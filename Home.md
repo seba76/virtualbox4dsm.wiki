@@ -1,4 +1,3 @@
-Welcome to the virtualbox4dsm wiki!
 ## How To Build
 
 Assuming we are building for bromolow platform and DSM version 6.2 following commands need to be executed.
