@@ -26,16 +26,16 @@ Assuming we are building for bromolow platform and DSM version 6.2 following com
      ├── linux-3.10.x/         
      └── virtualbox4dsm/ 
 ```
-
-Next we need to build our package, so from toolkit folder execute 
-	 
+Next we need to build our package, so from toolkit folder we first need to build Linux kernel which is required for building virtualbox drivers, this is executed only once. 
 ```
 ./pkgscripts-ng/PkgCreate.py -I -p bromolow -v 6.2 linux-3.10.x
+```
+After kernel we can build virtualbox package.
+```
 ./pkgscripts-ng/PkgCreate.py -I -p bromolow -v 6.2 virtualbox4dsm
 ```
-
+If you made some changes to virtualbox package just rebuild vbox, kernel doesn't have to be built again.
 After second command you should check if you have spk package.
-
 ```
 build_env/ds.bromolow-6.2/image/packages/virtualbox4dsm-bromolow-5.2.16-123759.spk 
 ```
