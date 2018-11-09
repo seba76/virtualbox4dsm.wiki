@@ -7,7 +7,7 @@ Assuming we are building for bromolow platform and DSM version 6.2 following com
  mkdir toolkit
  cd toolkit
  git clone https://github.com/SynologyOpenSource/pkgscripts-ng.git
- ./pkgscripts-ng/EnvDeploy -v 6.2 -p bromolow
+ sudo ./pkgscripts-ng/EnvDeploy -v 6.2 -p bromolow
  mkdir source
  cd source
  git clone https://github.com/seba76/virtualbox.git
