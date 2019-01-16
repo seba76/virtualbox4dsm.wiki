@@ -40,3 +40,9 @@ After second command you should check if you have spk package.
 build_env/ds.bromolow-6.2/image/packages/virtualbox4dsm-bromolow-5.2.16-123759.spk 
 ```
 If not check log.build and log.install in build_env/ds.bromolow-6.2/ folder to see what went wrong.
+
+### Synology build
+For building on Synology box you need to install python3 package and create link in right location.
+```
+sudo ln -s /usr/local/bin/python3  /usr/bin/python3
+```
