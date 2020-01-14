@@ -1,4 +1,4 @@
-File that might help to identify what went wrong:
+File that might help you to identify what went wrong:
 
 **scripts.log** - contains output from startup scripts, located in virtualbox share folder. default: _/volume1/virtualbox/scripts.log_
 
